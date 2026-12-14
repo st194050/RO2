@@ -22,8 +22,7 @@ module system (
 );
 
 
-    // Takt: In der Simulation erzeugen wir ihn selbst (100 MHz, also
-    // 10 ns Periode), auf dem Board kommt er vom Oszillator.
+   
   
     reg clk;
     
